@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2003,A,0,HS - Integrated Household Survey,SL_TLF_MANF,694,ISIC4_C,PT,2025-02-27T00:00:00,2018,Repository: ILO-STATISTICS - Micro data processing,2.56
+2004,A,0,HS - Integrated Household Survey,SL_TLF_MANF,694,ISIC4_C,PT,2025-02-27T00:00:00,2018,Repository: ILO-STATISTICS - Micro data processing,0.49
+2014,A,0,HS - Integrated Household Survey,SL_TLF_MANF,694,ISIC4_C,PT,2025-02-27T00:00:00,2018,Repository: ILO-STATISTICS - Micro data processing,2.82
+2018,A,0,HS - Integrated Household Survey,SL_TLF_MANF,694,ISIC4_C,PT,2025-02-27T00:00:00,2018,Repository: ILO-STATISTICS - Micro data processing,4.12

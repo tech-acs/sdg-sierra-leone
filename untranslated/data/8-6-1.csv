@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,None,Y15T24,PT,2025-03-15T00:00:00,2018,21.13
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,None,Y15T24,PT,2025-03-15T00:00:00,2018,32.31
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,None,Y15T24,PT,2025-03-15T00:00:00,2018,33.17
+2003,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,F,Y15T24,PT,2025-03-15T00:00:00,2018,23.18
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,F,Y15T24,PT,2025-03-15T00:00:00,2018,33.45
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,F,Y15T24,PT,2025-03-15T00:00:00,2018,34.81
+2003,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,M,Y15T24,PT,2025-03-15T00:00:00,2018,18.87
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,M,Y15T24,PT,2025-03-15T00:00:00,2018,31.05
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_TLF_NEET,694,M,Y15T24,PT,2025-03-15T00:00:00,2018,31.23

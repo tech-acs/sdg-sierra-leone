@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,None,Y_GE15,None,PT,2025-03-15T00:00:00,2018,93.11
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2018,99.72
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2018,87.48
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,F,Y_GE15,None,PT,2025-03-15T00:00:00,2018,96.63
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2018,99.94
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2018,93.76
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,M,Y_GE15,None,PT,2025-03-15T00:00:00,2018,89.28
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2018,99.49
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Integrated Household Survey,SL_ISV_IFEM,694,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2018,80.76

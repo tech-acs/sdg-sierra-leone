@@ -1,0 +1,125 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,61.2074
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,62.63932
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,64.25035
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,70.33007
+2018,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,50.22237
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,73.04652
+2020,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,52.11757
+2021,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,AGG_2_3,PT,2025-03-05T00:00:00,2021,82.88831
+2001,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,76.26374
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,42.36271
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,49.26661
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,44.5913
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,54.06017
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,37.26676
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,55.5606
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,51.63493
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,51.9389
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_02,PT,2025-03-05T00:00:00,2023,59.35224
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,48.01836
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,54.60126
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,57.11606
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,53.8223
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,63.17269
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,60.91665
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,63.64741
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,63.06318
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,73.1433
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_1,PT,2025-03-05T00:00:00,2023,66.17689
+2011,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,59.02767
+2012,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,60.74703
+2013,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,64.32103
+2015,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,68.68736
+2017,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,53.27679
+2018,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,54.30123
+2019,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,72.04344
+2021,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,81.44201
+2022,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_2,PT,2025-03-05T00:00:00,2022,64.8838
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_3,PT,2025-03-05T00:00:00,2019,67.54545
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_3,PT,2025-03-05T00:00:00,2019,67.50386
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_3,PT,2025-03-05T00:00:00,2019,64.09229
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_3,PT,2025-03-05T00:00:00,2019,73.47455
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,None,ISCED11_3,PT,2025-03-05T00:00:00,2019,75.07367
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,79.10448
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,80.52632
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,74.99058
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,78.55462
+2018,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,63.69474
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,82.15005
+2020,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,66.91028
+2021,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,AGG_2_3,PT,2025-03-05T00:00:00,2021,87.91083
+2001,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,72.55937
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,44.69994
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,50.61728
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,46.85641
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,56.29454
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,58.07211
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,52.58303
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,52.88425
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_02,PT,2025-03-05T00:00:00,2023,59.77754
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,64.37238
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,68.93713
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,68.95699
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,65.94358
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,79.47431
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,70.90761
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,73.45982
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,72.1512
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,78.94391
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_1,PT,2025-03-05T00:00:00,2023,72.29801
+2011,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,79.06584
+2012,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,80.63475
+2013,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,77.24138
+2015,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,82.89855
+2017,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,65.91992
+2018,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,67.38238
+2019,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,81.71157
+2021,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,87.04091
+2022,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_2,PT,2025-03-05T00:00:00,2022,72.47921
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_3,PT,2025-03-05T00:00:00,2019,79.29155
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_3,PT,2025-03-05T00:00:00,2019,80.04751
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_3,PT,2025-03-05T00:00:00,2019,67.68
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_3,PT,2025-03-05T00:00:00,2019,68.61878
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,F,ISCED11_3,PT,2025-03-05T00:00:00,2019,83.84333
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,58.65781
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,60.12221
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,62.62471
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,69.0354
+2018,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,48.14871
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,71.64266
+2020,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,49.85754
+2021,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,AGG_2_3,PT,2025-03-05T00:00:00,2021,82.05926
+2001,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,94.73684
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,31.51042
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,42.24599
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,34.35701
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,44.0708
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,42.84404
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,44.91279
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,44.68705
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_02,PT,2025-03-05T00:00:00,2023,56.65529
+2011,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,42.54507
+2012,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,49.66712
+2013,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,52.71304
+2015,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,49.15639
+2017,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,57.16101
+2018,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,56.70713
+2019,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,59.45776
+2020,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,59.01193
+2021,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,70.50075
+2023,A,0,Source: UIS Dynamic template based on data provided by country Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_1,PT,2025-03-05T00:00:00,2023,63.14249
+2011,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,55.79559
+2012,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,57.51725
+2013,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,62.12159
+2015,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,66.29533
+2017,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,51.09705
+2018,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,51.87613
+2019,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,70.22052
+2021,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,80.31496
+2022,A,0,Source: UIS Dynamic Template based on 2022 Annual School Census Report (https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf) Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_2,PT,2025-03-05T00:00:00,2022,63.38957
+2011,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_3,PT,2025-03-05T00:00:00,2019,66.47657
+2012,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_3,PT,2025-03-05T00:00:00,2019,66.39327
+2013,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_3,PT,2025-03-05T00:00:00,2019,63.69302
+2015,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_3,PT,2025-03-05T00:00:00,2019,74.14028
+2019,A,0,Source: UIS Dynamic template based on UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,694,M,ISCED11_3,PT,2025-03-05T00:00:00,2019,74.2797
